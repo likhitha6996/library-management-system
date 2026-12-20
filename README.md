@@ -121,7 +121,8 @@ classDiagram
     }
 
     class Main {
-        +main(args) void
+        +main(args) void......
+        .....
     }
 
     Book --> BookStatus : uses
